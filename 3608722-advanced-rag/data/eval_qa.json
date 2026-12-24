@@ -1,0 +1,378 @@
+[
+  {
+    "id": "q01",
+    "question": "Какой шаг окна при chunk_size=500 и chunk_overlap=100?",
+    "reference_answer": "400 символов.",
+    "relevant_doc_ids": [
+      "rag"
+    ],
+    "relevant_section_ids": [
+      "rag/chunking"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q02",
+    "question": "Какие префиксы нужны multilingual-e5-small для запроса и документа?",
+    "reference_answer": "query: для запроса, passage: для документа; размерность 384.",
+    "relevant_doc_ids": [
+      "vector"
+    ],
+    "relevant_section_ids": [
+      "vector/encoders"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q03",
+    "question": "Что означает HTTP 400 при отправке вектора 768 в коллекцию 384?",
+    "reference_answer": "Некорректный запрос из-за несовместимой размерности; проверить схему и переиндексировать при её смене.",
+    "relevant_doc_ids": [
+      "databases"
+    ],
+    "relevant_section_ids": [
+      "databases/errors"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q04",
+    "question": "Как расшифровывается HNSW?",
+    "reference_answer": "Hierarchical Navigable Small World.",
+    "relevant_doc_ids": [
+      "hnsw"
+    ],
+    "relevant_section_ids": [
+      "hnsw/graph"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q05",
+    "question": "Как выглядит формула weighted RRF и типичное значение c?",
+    "reference_answer": "Σ w_i/(c+rank_i(d)), ранг с 1, c часто 60.",
+    "relevant_doc_ids": [
+      "lexical"
+    ],
+    "relevant_section_ids": [
+      "lexical/rrf"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q06",
+    "question": "Какие Cross-Encoder модели обучены на mMARCO и MS MARCO?",
+    "reference_answer": "mMARCO: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1; MS MARCO: cross-encoder/ms-marco-MiniLM-L-6-v2.",
+    "relevant_doc_ids": [
+      "rerank"
+    ],
+    "relevant_section_ids": [
+      "rerank/models"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q07",
+    "question": "Что означает HyDE?",
+    "reference_answer": "Hypothetical Document Embeddings: поиск по вектору гипотетического документа.",
+    "relevant_doc_ids": [
+      "transforms"
+    ],
+    "relevant_section_ids": [
+      "transforms/hyde"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q08",
+    "question": "Как child_id связывается с parent section_id?",
+    "reference_answer": "Каждый дочерний фрагмент хранит идентификатор родительского раздела.",
+    "relevant_doc_ids": [
+      "parent"
+    ],
+    "relevant_section_ids": [
+      "parent/mapping"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q09",
+    "question": "Что означает ошибка context_length_exceeded?",
+    "reference_answer": "Превышен лимит токенов контекстного окна, включая вход и резерв на выход.",
+    "relevant_doc_ids": [
+      "context"
+    ],
+    "relevant_section_ids": [
+      "context/budget"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q10",
+    "question": "Как вычисляется NDCG@K при бинарной релевантности?",
+    "reference_answer": "DCG/IDCG; DCG суммирует rel_i/log₂(i+1), IDCG — идеальный порядок.",
+    "relevant_doc_ids": [
+      "evaluation"
+    ],
+    "relevant_section_ids": [
+      "evaluation/ndcg"
+    ],
+    "query_type": "lexical"
+  },
+  {
+    "id": "q11",
+    "question": "Можно ли обновлять знания помощника без повторного обучения?",
+    "reference_answer": "Да, RAG позволяет обновить внешний корпус и индекс без переобучения LLM.",
+    "relevant_doc_ids": [
+      "rag"
+    ],
+    "relevant_section_ids": [
+      "rag/architecture"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q12",
+    "question": "Почему близкие по смыслу фразы могут находиться даже без одинаковых слов?",
+    "reference_answer": "Dense retrieval кодирует смысл; нормализованные векторы сравнивают по косинусу.",
+    "relevant_doc_ids": [
+      "vector"
+    ],
+    "relevant_section_ids": [
+      "vector/cosine"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q13",
+    "question": "Какую локальную базу использовать для временного эксперимента и как сохранить данные после перезапуска?",
+    "reference_answer": "Chroma EphemeralClient / PersistentClient(path); Qdrant :memory: / постоянный путь или сервер.",
+    "relevant_doc_ids": [
+      "databases"
+    ],
+    "relevant_section_ids": [
+      "databases/chroma",
+      "databases/qdrant"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q14",
+    "question": "Как при ограниченном времени ответа выбирать ширину обхода графа?",
+    "reference_answer": "Измерить recall относительно точного поиска и задержку при разных ef, выбрать минимальный ef с целевым качеством.",
+    "relevant_doc_ids": [
+      "hnsw"
+    ],
+    "relevant_section_ids": [
+      "hnsw/tradeoff"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q15",
+    "question": "Почему буквальный поиск может хуже находить русские перефразировки?",
+    "reference_answer": "BM25 опирается на совпадение токенов и чувствителен к словоформам; dense сопоставляет смысл.",
+    "relevant_doc_ids": [
+      "lexical",
+      "vector"
+    ],
+    "relevant_section_ids": [
+      "lexical/bm25",
+      "vector/cosine"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q16",
+    "question": "Почему модель, читающая вопрос и абзац вместе, стоит после первого этапа поиска?",
+    "reference_answer": "Она оценивает пары совместно, требует отдельного прохода для каждой, поэтому применяется к ограниченному пулу.",
+    "relevant_doc_ids": [
+      "rerank"
+    ],
+    "relevant_section_ids": [
+      "rerank/cross"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q17",
+    "question": "Как понять местоимение в уточняющей реплике пользователя при поиске?",
+    "reference_answer": "Переформулировать вопрос с учётом истории в самостоятельный запрос, сохраняя сущности.",
+    "relevant_doc_ids": [
+      "transforms"
+    ],
+    "relevant_section_ids": [
+      "transforms/condensation"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q18",
+    "question": "Как оставить в найденных текстах только полезные для вопроса оригинальные фразы?",
+    "reference_answer": "Экстрактивное контекстное сжатие выделяет релевантные предложения в исходном порядке, сохраняя источник.",
+    "relevant_doc_ids": [
+      "parent"
+    ],
+    "relevant_section_ids": [
+      "parent/compression"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q19",
+    "question": "Почему модель может упустить факт, хотя он находится среди многих поданных абзацев?",
+    "reference_answer": "Эффект lost in the middle и шум длинного контекста; важные сведения в середине используются хуже.",
+    "relevant_doc_ids": [
+      "context"
+    ],
+    "relevant_section_ids": [
+      "context/lost"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q20",
+    "question": "Чем неполный, но подтверждённый источниками ответ отличается от выдуманного?",
+    "reference_answer": "Faithfulness проверяет подтверждение контекстом; correctness — соответствие и полноту относительно эталона.",
+    "relevant_doc_ids": [
+      "evaluation"
+    ],
+    "relevant_section_ids": [
+      "evaluation/judge"
+    ],
+    "query_type": "semantic"
+  },
+  {
+    "id": "q21",
+    "question": "Если правильного раздела нет в найденных фрагментах, а модель придумывает ответ, как разделить два сбоя и проверить их?",
+    "reference_answer": "Retrieval miss проверяют попаданием/recall раздела, hallucination — подтверждением утверждений контекстом; Faithfulness и Correctness оценивают ответ.",
+    "relevant_doc_ids": [
+      "evaluation",
+      "rag"
+    ],
+    "relevant_section_ids": [
+      "rag/failure",
+      "evaluation/judge"
+    ],
+    "query_type": "complex"
+  },
+  {
+    "id": "q22",
+    "question": "Почему при переходе с E5 на MiniLM необходимо заново индексировать документы, хотя оба вектора 384?",
+    "reference_answer": "Пространства разных энкодеров несовместимы; E5 требует префиксов, MiniLM нет, все векторы нужно пересчитать.",
+    "relevant_doc_ids": [
+      "vector"
+    ],
+    "relevant_section_ids": [
+      "vector/encoders",
+      "vector/index"
+    ],
+    "query_type": "complex"
+  },
+  {
+    "id": "q23",
+    "question": "Как сохранять идентификаторы разделов и ограничивать поиск по языку в Qdrant, включая цитирование?",
+    "reference_answer": "Хранить doc_id, section_id, язык в payload, применить фильтр; связать child с родителем и именем файла.",
+    "relevant_doc_ids": [
+      "databases",
+      "parent"
+    ],
+    "relevant_section_ids": [
+      "databases/qdrant",
+      "parent/mapping"
+    ],
+    "query_type": "complex"
+  },
+  {
+    "id": "q24",
+    "question": "Какие параметры HNSW изменить ради качества при построении, а какой — непосредственно при поиске, как измерить компромисс?",
+    "reference_answer": "M и ef_construct при построении, hnsw_ef при запросе; измерить ANN recall относительно точного поиска и задержку.",
+    "relevant_doc_ids": [
+      "hnsw"
+    ],
+    "relevant_section_ids": [
+      "hnsw/parameters",
+      "hnsw/tradeoff"
+    ],
+    "query_type": "complex"
+  },
+  {
+    "id": "q25",
+    "question": "Как совместить косинусные и BM25 оценки без калибровки чисел и почему глубина кандидатов важна?",
+    "reference_answer": "Weighted RRF суммирует взвешенные обратные ранги; per-retriever k расширяет пул, улучшая шанс попадания ценой вычислений.",
+    "relevant_doc_ids": [
+      "lexical"
+    ],
+    "relevant_section_ids": [
+      "lexical/rrf",
+      "lexical/weights"
+    ],
+    "query_type": "complex"
+  },
+  {
+    "id": "q26",
+    "question": "Может ли Cross-Encoder восстановить пропущенный раздел и как диагностировать ситуацию, когда он найден, но стоит низко?",
+    "reference_answer": "Нет, переупорядочивает кандидатов; проверять recall пула и MRR/NDCG после ранжирования.",
+    "relevant_doc_ids": [
+      "rerank"
+    ],
+    "relevant_section_ids": [
+      "rerank/cross",
+      "rerank/candidate"
+    ],
+    "query_type": "complex"
+  },
+  {
+    "id": "q27",
+    "question": "Чем расширение запроса несколькими вариантами отличается от поиска по воображаемому ответу, где источник для генерации?",
+    "reference_answer": "Multi-Query ищет по перефразировкам и объединяет ранги, HyDE ищет по вектору гипотетического документа; источники — реальные найденные фрагменты.",
+    "relevant_doc_ids": [
+      "transforms"
+    ],
+    "relevant_section_ids": [
+      "transforms/multi",
+      "transforms/hyde"
+    ],
+    "query_type": "complex"
+  },
+  {
+    "id": "q28",
+    "question": "Как совместить короткие индексируемые фрагменты с полным контекстом и избежать повторов и лишнего текста?",
+    "reference_answer": "Переходить от child к parent, дедуплицировать по section_id, затем экстрактивно сжимать релевантные предложения.",
+    "relevant_doc_ids": [
+      "parent"
+    ],
+    "relevant_section_ids": [
+      "parent/mapping",
+      "parent/balance",
+      "parent/compression"
+    ],
+    "query_type": "complex"
+  },
+  {
+    "id": "q29",
+    "question": "Как учесть историю, выход модели и цену дополнительных вызовов при ограничении контекстного окна и бюджета RAG?",
+    "reference_answer": "Выделять токены входа (история, вопрос, источники) и выхода; суммировать стоимость входных и выходных токенов всех вызовов.",
+    "relevant_doc_ids": [
+      "context"
+    ],
+    "relevant_section_ids": [
+      "context/budget",
+      "context/cost"
+    ],
+    "query_type": "complex"
+  },
+  {
+    "id": "q30",
+    "question": "Почему при двух нужных разделах один первый результат даёт Hit=1, но Recall=0.5, и чем NDCG отличается от MRR?",
+    "reference_answer": "Hit проверяет любое попадание, Recall долю найденных разделов, MRR первый релевантный ранг, NDCG позиции всех релевантных с логарифмической скидкой.",
+    "relevant_doc_ids": [
+      "evaluation"
+    ],
+    "relevant_section_ids": [
+      "evaluation/ranking",
+      "evaluation/ndcg"
+    ],
+    "query_type": "complex"
+  }
+]

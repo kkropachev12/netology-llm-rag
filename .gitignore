@@ -1,0 +1,29 @@
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*secret*
+*token*
+
+# Model weights
+*.gguf
+*.safetensors
+*.bin
+
+# Local state and caches
+__pycache__/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+qdrant_storage/
+chroma_db/
+**/qdrant_storage/
+**/chroma_db/
+*.sqlite3
+langfuse_data/
+3608722-advanced-rag/assets/.api_usage.json
+3608722-advanced-rag/assets/.api_usage.tmp
